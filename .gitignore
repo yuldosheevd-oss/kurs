@@ -1,0 +1,6 @@
+# Render natijalari va AE loglari
+*.mp4
+*.mov
+*Logs/
+*.done
+.DS_Store
